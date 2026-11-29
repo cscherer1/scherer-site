@@ -51,7 +51,8 @@ export const workCaseStudies: WorkCaseStudy[] = [
       "Kokoro TTS",
     ],
     metrics: [
-      { value: "1,555", label: "commits, single operator" },
+      { value: "1,556", label: "commits, single operator" },
+      { value: "1,529", label: "automated tests" },
       { value: "26", label: "active development days" },
       { value: "9", label: "verification gate stages" },
     ],
@@ -113,9 +114,9 @@ export const workCaseStudies: WorkCaseStudy[] = [
       "LLM fit scoring",
     ],
     metrics: [
-      { value: "384", label: "commits, single operator" },
-      { value: "132", label: "automated test functions" },
-      { value: "82 + 50", label: "pipeline + renderer tests green" },
+      { value: "461", label: "commits across two repos" },
+      { value: "725", label: "automated tests" },
+      { value: "26", label: "active development days" },
     ],
     sections: [
       {
@@ -168,7 +169,7 @@ export const workCaseStudies: WorkCaseStudy[] = [
     metrics: [
       { value: "9", label: "verification gate stages" },
       { value: "static · unit · api · ui", label: "checks on every deploy" },
-      { value: "every run", label: "disposable, isolated containers" },
+      { value: "disposable", label: "isolated containers per run" },
     ],
     sections: [
       {
@@ -218,8 +219,9 @@ export const workCaseStudies: WorkCaseStudy[] = [
     status: "In development · private test build · public release planned",
     tech: ["TypeScript", "Vite", "Three.js", "Rapier · WASM", "Canvas 2D", "PWA"],
     metrics: [
-      { value: "368", label: "commits" },
-      { value: "9 days", label: "first playable core" },
+      { value: "1,091", label: "commits" },
+      { value: "4,724", label: "automated tests" },
+      { value: "9 days", label: "to first playable core" },
       { value: "5", label: "upgrade systems wired" },
     ],
     trailer: {
@@ -331,7 +333,7 @@ export const workCaseStudies: WorkCaseStudy[] = [
     metrics: [
       { value: "71", label: "services running on owned hardware" },
       { value: "0", label: "open inbound ports" },
-      { value: "single-operator", label: "designed, built and maintained" },
+      { value: "305", label: "automated tests" },
     ],
     sections: [
       {
