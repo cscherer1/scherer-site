@@ -151,6 +151,36 @@
   background: rgba(255, 255, 255, 0.05);
 }
 
+/* Metrics strip */
+.metrics {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+.metric {
+  border: 1px solid var(--border);
+  background: rgba(122, 162, 255, 0.06);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.metricValue {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--text);
+}
+.metricLabel {
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
 /* Index grid + cards */
 .grid {
   list-style: none;
