@@ -41,6 +41,17 @@ export default function WorkDetailPage() {
             ))}
           </ul>
         </div>
+
+        {study.metrics && study.metrics.length > 0 ? (
+          <ul className={styles.metrics}>
+            {study.metrics.map((metric) => (
+              <li key={metric.label} className={styles.metric}>
+                <span className={styles.metricValue}>{metric.value}</span>
+                <span className={styles.metricLabel}>{metric.label}</span>
+              </li>
+            ))}
+          </ul>
+        ) : null}
       </header>
 
       {study.trailer ? (

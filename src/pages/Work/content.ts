@@ -10,6 +10,13 @@ export type WorkTrailer = {
   caption: string;
 };
 
+export type WorkMetric = {
+  /** Short human-facing figure or phrase (e.g. "1,554 commits"). */
+  value: string;
+  /** What the figure measures (e.g. "Git history, one operator"). */
+  label: string;
+};
+
 export type WorkCaseStudy = {
   slug: string;
   eyebrow: string;
@@ -17,6 +24,8 @@ export type WorkCaseStudy = {
   summary: string;
   status: string;
   tech: string[];
+  /** Optional scannable outcomes. Every value must be real and traceable. */
+  metrics?: WorkMetric[];
   sections: WorkSection[];
   trailer?: WorkTrailer;
 };
@@ -40,6 +49,11 @@ export const workCaseStudies: WorkCaseStudy[] = [
       "SQLite FTS5",
       "faster-whisper",
       "Kokoro TTS",
+    ],
+    metrics: [
+      { value: "1,555", label: "commits, single operator" },
+      { value: "26", label: "active development days" },
+      { value: "9", label: "verification gate stages" },
     ],
     sections: [
       {
@@ -98,6 +112,11 @@ export const workCaseStudies: WorkCaseStudy[] = [
       "Cloudflare Access",
       "LLM fit scoring",
     ],
+    metrics: [
+      { value: "384", label: "commits, single operator" },
+      { value: "132", label: "automated test functions" },
+      { value: "82 + 50", label: "pipeline + renderer tests green" },
+    ],
     sections: [
       {
         heading: "The problem",
@@ -146,6 +165,11 @@ export const workCaseStudies: WorkCaseStudy[] = [
       "A CI harness that runs every check in a throwaway container on an isolated network, so a test or migration can never reach the running stack.",
     status: "Private · disposable containers · single-operator",
     tech: ["Docker", "pytest", "pyflakes", "Browserless", "Bash", "Cloudflare Access"],
+    metrics: [
+      { value: "9", label: "verification gate stages" },
+      { value: "static · unit · api · ui", label: "checks on every deploy" },
+      { value: "every run", label: "disposable, isolated containers" },
+    ],
     sections: [
       {
         heading: "The problem",
@@ -193,6 +217,11 @@ export const workCaseStudies: WorkCaseStudy[] = [
       "A physics-based coin-pusher incremental, built web-first in TypeScript. In development as a private test build; public release planned.",
     status: "In development · private test build · public release planned",
     tech: ["TypeScript", "Vite", "Three.js", "Rapier · WASM", "Canvas 2D", "PWA"],
+    metrics: [
+      { value: "368", label: "commits" },
+      { value: "9 days", label: "first playable core" },
+      { value: "5", label: "upgrade systems wired" },
+    ],
     trailer: {
       poster: "/media/coin-cascade-trailer-poster.jpg",
       src: "/media/coin-cascade-trailer.mp4",
@@ -298,6 +327,11 @@ export const workCaseStudies: WorkCaseStudy[] = [
       "age encryption",
       "Bash",
       "BLE / Python",
+    ],
+    metrics: [
+      { value: "71", label: "services running on owned hardware" },
+      { value: "0", label: "open inbound ports" },
+      { value: "single-operator", label: "designed, built and maintained" },
     ],
     sections: [
       {
