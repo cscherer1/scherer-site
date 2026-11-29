@@ -219,16 +219,17 @@ export const workCaseStudies: WorkCaseStudy[] = [
     status: "In development · private test build · public release planned",
     tech: ["TypeScript", "Vite", "Three.js", "Rapier · WASM", "Canvas 2D", "PWA"],
     metrics: [
-      { value: "1,091", label: "commits" },
-      { value: "4,724", label: "automated tests" },
+      { value: "1,258", label: "commits, small and tested" },
+      { value: "64,535", label: "lines of automated tests" },
+      { value: "494", label: "test files" },
       { value: "9 days", label: "to first playable core" },
-      { value: "5", label: "upgrade systems wired" },
     ],
     trailer: {
       poster: "/media/coin-cascade-trailer-poster.jpg",
       src: "/media/coin-cascade-trailer.mp4",
       type: "video/mp4",
-      caption: "Captured from a private test build.",
+      caption:
+        "Gameplay captured from the live build; the OP-E mascot is the actual in-game art.",
     },
     sections: [
       {
@@ -240,7 +241,7 @@ export const workCaseStudies: WorkCaseStudy[] = [
       {
         heading: "What I built",
         paragraphs: [
-          "Coin Cascade is a physics-based coin-pusher incremental. Coins fall through a plinko tower onto a pusher shelf and get shoved over the ledge; whatever you push off is currency for upgrades that make the whole machine bigger, faster and richer. Special buckets trigger a BONUS SPIN wheel for coins, multipliers and free upgrades. The first playable core — tower, buckets, wheel, one-way pusher, five upgrades, save/load and a phone-friendly UI — came together in nine days across 368 commits.",
+          "Coin Cascade is a physics-based coin-pusher incremental. Coins fall through a plinko tower onto a pusher shelf and get shoved over the ledge; whatever you push off is currency for upgrades that make the whole machine bigger, faster and richer. Special buckets trigger a BONUS SPIN wheel for coins, multipliers and free upgrades. The first playable core — tower, buckets, wheel, one-way pusher, five upgrades, save/load and a phone-friendly UI — came together in nine days; the build has since grown to more than 1,200 small, individually tested commits.",
         ],
       },
       {
@@ -252,7 +253,7 @@ export const workCaseStudies: WorkCaseStudy[] = [
       {
         heading: "What it proves",
         paragraphs: [
-          "It is a rapid-iteration exercise with real constraints: a fixed-timestep physics loop, an economy that has to stay balanced under tuning, configuration-driven design with no hardcoded gameplay, and a test suite of 83 files and roughly 10,000 lines covering physics, the one-way pusher and the economy maths. The 3D codebase alone is about 24,000 lines.",
+          "It is a rapid-iteration exercise with real constraints: a fixed-timestep physics loop, an economy that has to stay balanced under tuning, configuration-driven design with no hardcoded gameplay, and a test suite of nearly 500 files and more than 64,000 lines covering physics, the one-way pusher and the economy maths. The production TypeScript alone is over 60,000 lines.",
         ],
       },
       {
