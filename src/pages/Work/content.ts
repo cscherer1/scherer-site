@@ -225,11 +225,11 @@ export const workCaseStudies: WorkCaseStudy[] = [
       { value: "9 days", label: "to first playable core" },
     ],
     trailer: {
-      poster: "/media/coin-cascade-trailer-poster-2026-11.jpg",
-      src: "/media/coin-cascade-trailer-2026-11.mp4",
+      poster: "/media/coin-cascade-trailer-poster-2026-11b.jpg",
+      src: "/media/coin-cascade-trailer-2026-11b.mp4",
       type: "video/mp4",
       caption:
-        "Gameplay captured from the live build across all six themed halls — from the seaside parlor down through the sunken grotto, midnight parlor, neon vault and golden gallery. The OP-E mascot is the actual in-game art.",
+        "Gameplay captured from the live Coin Cascade build — the cabinet, the coin bed, the ferris-wheel prize drop and the side rails, cut across a run. The OP-E mascot is the actual in-game art.",
     },
     sections: [
       {
